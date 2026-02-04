@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+venv/
+env/
+.env
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Dataset / runs / outputs (do not commit large files)
+Dataset/
+runs/
+logged_violations/
+outputs/
+
+# Model weights (use LFS or releases)
+*.pt
+
+# OS files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,6 @@
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+data/** binary
+*.png binary
+*.jpg binary
+*.jpeg binary
